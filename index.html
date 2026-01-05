@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuansa Kasir - Solusi Kasir Modern & Efisien</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                        },
+                        teal: {
+                            500: '#14b8a6',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .dark {
+            background-color: #0f172a;
+        }
+        .glass-nav {
+            backdrop-filter: blur(10px);
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+        .dark .glass-nav {
+            background-color: rgba(15, 23, 42, 0.9);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 transition-colors duration-300 dark:text-slate-100">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-slate-200 dark:border-slate-800 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <!-- Logo & Brand -->
+                <div class="flex items-center space-x-2">
+                    <div class="bg-primary-600 p-2 rounded-lg text-white">
+                        <i class="fas fa-cash-register text-xl"></i>
+                    </div>
+                    <span class="text-xl font-bold tracking-tight text-primary-700 dark:text-primary-500">Nuansa Kasir</span>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="flex items-center space-x-4">
+                    <a href="https://nuansa.net" target="_blank" class="p-2 text-slate-600 hover:text-primary-600 dark:text-slate-400 dark:hover:text-primary-400 transition" title="Home Nuansa.net">
+                        <i class="fas fa-home text-lg"></i>
+                    </a>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="theme-toggle" class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                        <i id="theme-toggle-dark-icon" class="hidden fas fa-moon text-lg"></i>
+                        <i id="theme-toggle-light-icon" class="hidden fas fa-sun text-lg"></i>
+                    </button>
+
+                    <a href="https://wa.me/6282313544664?text=Halo%20Nuansa%20Kasir,%20saya%20tertarik%20dengan%20aplikasi%20kasirnya." 
+                       class="hidden md:block bg-primary-600 hover:bg-primary-700 text-white px-5 py-2 rounded-full text-sm font-semibold transition shadow-lg shadow-primary-500/30">
+                        Hubungi Kami
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-16 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 dark:text-white leading-tight mb-6">
+                Kelola Bisnis Lebih <span class="text-primary-600">Efisien</span> dengan Nuansa Kasir
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 dark:text-slate-400 mb-10 max-w-2xl mx-auto">
+                Sistem Point of Sale (POS) modern yang dirancang untuk mempercepat transaksi, mengelola stok secara real-time, dan memantau laporan penjualan dalam satu genggaman.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#demo" class="bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-primary-500/30 transition transform hover:-translate-y-1">
+                    Coba Demo Sekarang
+                </a>
+                <a href="https://wa.me/6282313544664?text=Halo%20Nuansa%20Kasir,%20saya%20tertarik%20dengan%20aplikasi%20kasirnya." class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-50 dark:hover:bg-slate-700 transition">
+                    Tanya via WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Demo Section (App Mockup) -->
+    <section id="demo" class="py-16 px-4 bg-slate-100 dark:bg-slate-900/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl border-8 border-slate-200 dark:border-slate-800">
+                <!-- Dashboard UI Simulation -->
+                <div class="bg-white dark:bg-slate-800 w-full min-h-[400px] flex flex-col">
+                    <div class="h-12 border-b border-slate-100 dark:border-slate-700 flex items-center px-4 justify-between bg-slate-50 dark:bg-slate-800">
+                        <div class="flex space-x-2">
+                            <div class="w-3 h-3 bg-red-400 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-400 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-400 rounded-full"></div>
+                        </div>
+                        <span class="text-xs font-mono text-slate-400">kasih.nuansa.net/dashboard</span>
+                        <div></div>
+                    </div>
+                    <div class="flex flex-1 overflow-hidden">
+                        <!-- Sidebar Mock -->
+                        <div class="w-16 md:w-48 bg-slate-50 dark:bg-slate-900 border-r border-slate-100 dark:border-slate-700 p-4 hidden sm:block">
+                            <div class="space-y-4">
+                                <div class="h-4 bg-primary-200 dark:bg-primary-900/30 rounded w-full"></div>
+                                <div class="h-4 bg-slate-200 dark:bg-slate-800 rounded w-3/4"></div>
+                                <div class="h-4 bg-slate-200 dark:bg-slate-800 rounded w-5/6"></div>
+                            </div>
+                        </div>
+                        <!-- Content Mock -->
+                        <div class="flex-1 p-6">
+                            <div class="grid grid-cols-3 gap-4 mb-6">
+                                <div class="bg-primary-50 dark:bg-primary-900/10 p-4 rounded-lg border border-primary-100 dark:border-primary-900/20">
+                                    <div class="text-xs text-primary-600 dark:text-primary-400">Total Penjualan</div>
+                                    <div class="text-lg font-bold">Rp 12.500.000</div>
+                                </div>
+                                <div class="bg-emerald-50 dark:bg-emerald-900/10 p-4 rounded-lg border border-emerald-100 dark:border-emerald-900/20">
+                                    <div class="text-xs text-emerald-600 dark:text-emerald-400">Transaksi</div>
+                                    <div class="text-lg font-bold">142</div>
+                                </div>
+                                <div class="bg-orange-50 dark:bg-orange-900/10 p-4 rounded-lg border border-orange-100 dark:border-orange-900/20">
+                                    <div class="text-xs text-orange-600 dark:text-orange-400">Stok Rendah</div>
+                                    <div class="text-lg font-bold text-orange-600">12 Item</div>
+                                </div>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="h-32 bg-slate-50 dark:bg-slate-900 rounded-lg border border-dashed border-slate-300 dark:border-slate-700 flex items-center justify-center italic text-slate-400">
+                                    [ Grafik Penjualan Real-time ]
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Fitur Unggulan Kami</h2>
+                <p class="text-slate-600 dark:text-slate-400">Segala hal yang Anda butuhkan untuk mengelola toko dalam satu sistem.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 hover:border-primary-500 transition group">
+                    <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/30 text-primary-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-boxes-stacked text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Stok Real-time</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Kelola inventori secara otomatis saat transaksi terjadi. Update stok instan tanpa manual.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 hover:border-primary-500 transition group">
+                    <div class="w-12 h-12 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-chart-line text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Laporan Penjualan</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Dapatkan data penjualan harian, mingguan, hingga bulanan secara akurat dan mudah dibaca.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 hover:border-primary-500 transition group">
+                    <div class="w-12 h-12 bg-orange-100 dark:bg-orange-900/30 text-orange-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-print text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Cetak Struk</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Mendukung berbagai jenis printer termal (Bluetooth/USB) untuk bukti transaksi pelanggan.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 hover:border-primary-500 transition group">
+                    <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 text-purple-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-users text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Multi-user</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Tambah karyawan sebagai kasir dengan hak akses yang dapat dibatasi oleh pemilik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-300 py-12 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-12">
+            <div>
+                <h4 class="text-white font-bold text-lg mb-4">Nuansa Kasir</h4>
+                <p class="text-sm">Partner digital terbaik untuk kemajuan UMKM Indonesia. Modern, Cepat, dan Terpercaya.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold text-lg mb-4">Tautan</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="https://nuansa.net" class="hover:text-primary-400">Nuansa.net</a></li>
+                    <li><a href="#" class="hover:text-primary-400">Syarat & Ketentuan</a></li>
+                    <li><a href="#" class="hover:text-primary-400">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold text-lg mb-4">Kontak</h4>
+                <p class="text-sm mb-2"><i class="fas fa-phone mr-2 text-primary-500"></i> +62 823-1354-4664</p>
+                <p class="text-sm mb-4"><i class="fas fa-globe mr-2 text-primary-500"></i> kasih.nuansa.net</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto border-t border-slate-800 mt-12 pt-8 text-center text-xs">
+            &copy; 2024 Nuansa Kasir - Member of <a href="https://nuansa.net" class="text-primary-500">Nuansa.net</a>. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="fixed bottom-6 right-6 p-4 bg-primary-600 text-white rounded-full shadow-2xl opacity-0 translate-y-10 transition-all duration-300 focus:outline-none hover:bg-primary-700 z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Theme Logic
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+        const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+
+        // Check Local Storage or User Preference
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            themeToggleLightIcon.classList.remove('hidden');
+        } else {
+            document.documentElement.classList.remove('dark');
+            themeToggleDarkIcon.classList.remove('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            themeToggleDarkIcon.classList.toggle('hidden');
+            themeToggleLightIcon.classList.toggle('hidden');
+
+            if (localStorage.getItem('color-theme')) {
+                if (localStorage.getItem('color-theme') === 'light') {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('color-theme', 'dark');
+                } else {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('color-theme', 'light');
+                }
+            } else {
+                if (document.documentElement.classList.contains('dark')) {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('color-theme', 'light');
+                } else {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('color-theme', 'dark');
+                }
+            }
+        });
+
+        // Scroll to Top Logic
+        const scrollBtn = document.getElementById('scrollToTop');
+        
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollBtn.classList.remove('opacity-0', 'translate-y-10');
+                scrollBtn.classList.add('opacity-100', 'translate-y-0');
+            } else {
+                scrollBtn.classList.add('opacity-0', 'translate-y-10');
+                scrollBtn.classList.remove('opacity-100', 'translate-y-0');
+            }
+        };
+
+        scrollBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
+
